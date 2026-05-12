@@ -1,0 +1,39 @@
+* {
+   box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif; 
+    background:#02031a; }
+ .auth-container { display: flex; height: 100vh; } 
+ /* LEFT PANEL */ 
+ .left-panel { width: 50%; display: flex; align-items: center; justify-content: center; }
+  h1{ size: 25px; color: whitesmoke; } 
+  /* RIGHT PANEL */ 
+  .right-panel { width: 50%; padding: 60px; } 
+  .right-panel h2 { margin-bottom: 20px; } /* GOOGLE BUTTON */ 
+  .google-btn { width: 100%; padding: 12px; border: 1px solid #ddd; background: white; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; } 
+  .google-btn img { width: 20px; } /* DIVIDER */
+  .divider { display: flex; align-items: center; margin: 20px 0; }
+   .divider span { flex: 1; height: 1px; background: #ddd; } 
+   .divider p { margin: 0 10px; color: #999; }
+    /* FORM */ 
+    form input { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 8px; border: 1px solid #ddd; } 
+    .row { display: flex; gap: 10px; } 
+    .checkbox { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; } 
+    .checkbox a { color: #5b56e9; text-decoration: none; } 
+    .submit-btn { width: 100%; padding: 14px; border: none; border-radius: 8px; background-color: #4648da; color: white; font-size: 16px; cursor: pointer; } 
+    /* SIGN IN */ 
+    .signin { margin-top: 20px; text-align: center; } 
+    .signin a { color: #5b56e9; text-decoration: none; }
+    .switch { 
+      margin-top: 20px; 
+      text-align: center; 
+      color: whitesmoke;
+     }
+     .switch a {
+      color: #5b56e9;
+       cursor: pointer; 
+       text-decoration: none; 
+       font-weight: bold;
+       } 
+    input{
+       color:white;
+       }

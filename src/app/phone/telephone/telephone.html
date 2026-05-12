@@ -1,0 +1,68 @@
+<div class="min-h-full bg-gray-200">
+  <button
+    class="w-35 h-8 rounded-lg mt-4 ml-140 cursor-pointer bg-purple-300 hover:bg-purple-400 text-purple-950 font-bold">
+    Get a Number
+  </button>
+
+  <div class="bg-white h-125 w-170 ml-10 mt-4 rounded-lg">
+
+    <div class="flex">
+      <div class="ml-4 pt-4 font-semibold cursor-pointer text-gray-400 " [ngClass]="{ 'text-purple-950': isPurchased }">
+        
+        <a (click)="showPurchased() "><p >Purchased</p></a>
+      </div>
+
+      <div class="ml-6 pt-4 font-semibold cursor-pointer text-gray-400" [ngClass]="{ 'text-purple-950': !isPurchased }">
+        <a (click)="showImported()"><p>Imported</p></a>
+      </div>
+    </div>
+
+    <div class="border-b pt-4 text-gray-300"></div>
+
+   
+    <div *ngIf="isPurchased">
+      <div class="flex">
+        <div class="mt-3 ml-4 font-semibold text-gray-800"><h1>Type</h1></div>
+        <div class="mt-3 pl-10 font-semibold text-gray-800"><h1>Rewnewal Date</h1></div>
+        <div class="mt-3 pl-10 font-semibold text-gray-800"><h1>Release Date</h1></div>
+        <div class="mt-3 pl-10 font-semibold text-gray-800"><h1>Phone No</h1></div>
+        <div class="mt-3 pl-10 font-semibold text-gray-800"><h1>Cost</h1></div>
+        <div class="mt-3 pl-10 font-semibold text-gray-800"><h1>Auto Rewnewal</h1></div>
+      </div>
+
+      <div class="border-b pt-4 text-gray-300"></div>
+
+      <div class="flex flex-col mt-30 ml-80 h-25 w-25 rounded-full border-purple-500 border-2 bg-purple-300">
+        <div class="text-purple-950 mt-8 ml-9 text-2xl">
+          <i class="fa fa-folder-open"></i>
+        </div>
+      </div>
+
+      <div class="ml-60 mt-2 font-medium">
+        <p>No purchased phone numbers yet</p>
+      </div>
+    </div>
+
+   
+    <div *ngIf="!isPurchased">
+      <div class="flex">
+        <div class="mt-3 ml-4 font-semibold text-gray-800"><h1>Type</h1></div>
+        <div class="mt-3 pl-70 font-semibold text-gray-800"><h1>Phone No</h1></div>
+        <div class="mt-3 pl-45 font-semibold text-gray-800"><h1>Delete</h1></div>
+      </div>
+
+      <div class="border-b pt-4 text-gray-300"></div>
+
+      <div class="flex flex-col mt-30 ml-80 h-25 w-25 rounded-full border-purple-500 border-2 bg-purple-300">
+        <div class="text-purple-950 mt-8 ml-9 text-2xl">
+          <i class="fa fa-folder-open"></i>
+        </div>
+      </div>
+
+      <div class="ml-60 mt-2 font-medium">
+        <p>No imported phone numbers yet</p>
+      </div>
+    </div>
+
+  </div>
+</div>

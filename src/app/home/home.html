@@ -1,0 +1,36 @@
+<div class="flex h-screen  shadow-xl  ">
+  <div class="w-65 animated-gradient fixed top-0 h-screen">
+   <div class="p-4 flex items-center gap-3">
+  <img src="../../assets/imgs/logo-5.png" />
+  <button>
+    <i class="fa-solid fa-chevron-left text-purple-700 text-xl cursor-pointer"></i>
+  </button>
+</div>
+    <div class=" border-b">
+      
+    </div>
+    <div class=" border-b p-4">
+         <ul><li class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"> <i class="fa-solid fa-briefcase  text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i>  umarqadri@gmail.com</li></ul> 
+
+    </div>
+
+      <ul class="flex flex-col p-4 space-y-2">
+    <li routerLink="/home/overview" routerLinkActive="bg-white" class="shadow-lg rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"> <i class="fa fa-pie-chart ml-1.5 mr-1.5  text-purple-950 hover:text-lg" aria-hidden="true"></i>  Overview</li>
+   <li routerLink="/home/agents" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100 "><i class="fa fa-user text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i>  Agents</li>
+    <li routerLink="/home/knoweledge" routerLinkActive="bg-white"  class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"> <i class="fa fa-book  text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i>  Knowledge Base</li>
+    <li  routerLink="/home/contact" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"><i class="fa fa-users  text-purple-950  ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i> Contact</li>
+    <li routerLink="/home/phone" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"><i class="fa fa-phone  text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i> Phone</li>
+    <li routerLink="/home/voice" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"><i class="fa fa-microphone  text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i> Voice Library</li>
+    <li routerLink="/home/custom" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1.5 cursor-pointer hover:bg-gray-100"><i class="fa fa-at ml-1.5 mr-1.5  text-purple-950 hover:text-lg" aria-hidden="true"></i> Custom Fields</li>
+    <li routerLink="/home/conversition" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1 cursor-pointer hover:bg-gray-100"><i class="fa fa-history  text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i> Conversations</li>
+    <li routerLink="/home/form" routerLinkActive="bg-white" class="shadow-lg border-gray-400 rounded-lg p-1 cursor-pointer hover:bg-gray-100"><i class="fa fa-file  text-purple-950 ml-1.5 mr-1.5 hover:text-lg" aria-hidden="true"></i> Form</li>
+  </ul>
+      <div class=" border-b p-0"></div>
+
+  </div>
+  
+  <div class="w-full ml-63.5">
+   
+    <router-outlet></router-outlet>
+  </div>
+</div>

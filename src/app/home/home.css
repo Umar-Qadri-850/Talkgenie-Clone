@@ -1,0 +1,12 @@
+@import "tailwindcss";
+.animated-gradient {
+  background: linear-gradient(270deg, rgb(143, 90, 143), rgb(228, 203, 62),  rgb(26, 183, 109), rgba(101, 196, 222, 0.735));
+  background-size: 600% 600%; /* gradient ko bada karke move karte hain */
+  animation: moveGradient 8s linear infinite;
+}
+
+@keyframes moveGradient {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

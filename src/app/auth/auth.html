@@ -1,0 +1,77 @@
+ <title>Auth</title>
+<div class="col">
+<div class="auth-container">
+
+
+  <div class="left-panel">
+    <div class="img">
+      <img src="../../assets/imgs/Logo.png">
+    </div>
+  </div>
+
+  <hr class="divide">
+
+
+  <div class="right-panel">
+
+   
+    <div *ngIf="!isLogin">
+
+      <h1>Signup</h1>
+
+      <button class="google-btn">
+        <img src="../../assets/imgs/Google.jpg">
+        Sign up with Google
+      </button>
+
+      <div class="divider">
+        <span></span>
+        <p>or</p>
+        <span></span>
+      </div>
+         <form [formGroup]="isSignup" (ngSubmit)="signupSubmit()">
+          <input type="text" placeholder="Name" formControlName="Fname">
+      <input type="text" placeholder="Email" formControlName="email">
+      <input type="password" placeholder="password" formControlName="password">
+      <input type="password" placeholder="Confrim Password" formControlName="confirmPassword">
+        <button class="submit-btn">Create Account</button>
+      </form>
+      <p class="switch">
+        Already registered?
+        <a (click)="toggleForm()">Login</a>
+      </p>
+
+    </div>
+
+   
+    <div *ngIf="isLogin">
+
+      <h1>Login</h1>
+
+      <button class="google-btn">
+        <img src="../../assets/imgs/Google.jpg">
+        Sign in with Google
+      </button>
+
+      <div class="divider">
+        <span></span>
+        <p>or</p>
+        <span></span>
+      </div>
+
+      <form  [formGroup]="isloginform" (ngSubmit)="loginsubmit()">
+       <input type="text" placeholder="Email" formControlName="email">
+       <input type="password" placeholder="password" formControlName="password">
+        <button  class="submit-btn">Login</button>
+      </form>
+
+      <p class="switch">
+        New here?
+        <a (click)="toggleForm()">Create Account</a>
+      </p>
+
+    </div>
+
+  </div>
+</div>
+</div>
